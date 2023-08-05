@@ -1,0 +1,1 @@
+Az alábbi oldal alatt találhatók mindenféle információt a moderáció működéséről.
