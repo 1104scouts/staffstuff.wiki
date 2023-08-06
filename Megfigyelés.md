@@ -12,4 +12,7 @@ Alapértelmezetten minden aktív megfigyelő az alábbi - egyedi - megfigyelő m
 A megfigyelést a `/spectate` paranccsal indíthatod el. A parancs háromféle képpen indíthat utadra:
 1. **nincs paraméter:** Ha nem adsz meg extra infót, a program átvált téged megfigyelő módba és már mehetsz is.
 1. **egy játékost adtál meg:** Ebben az esetben a program először átrak megfigyelő módba, majd átteleportál a megadott játékosra.
-1. ****
+1. **random játékost adsz meg:** Ha a parancs mögé beírod, hogy `random`, a parancs kiválaszt egy random játékost, akire átteleportál miután megfigyelő módba rakott.
+
+### A megfigyelés befejezése
+Ha befejeznéd az aktuális megfigyelésedet, csak írd be újra a `/spectate` parancsot mindenféle paraméter nélkül. Ekkor a program felajánlja, hogy vissza teleportál a kiindulási pontra. Ha elfogadod visszavisz, ha nem ott helyben átváltoztat túlélőbe. Innentől kezdve nem fogsz tudni repülni, sebződhetsz és látnak a többiek is.
